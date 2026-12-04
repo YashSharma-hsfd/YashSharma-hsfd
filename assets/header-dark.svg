@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img">
+<title>Yash Sharma. Models that survive out-of-sample. MSc Data Science, Hochschule Fulda. Chart: six portfolio strategies, return against volatility, on a held-out year; the genetic algorithm leads with Sharpe 2.20.</title>
+<text class="id" x="28" y="98" font-size="46" font-weight="600" letter-spacing="-1" fill="#f0f6fc">Yash Sharma</text>
+<text class="id" x="29" y="136" font-size="21" fill="#9198a1">Models that survive out-of-sample.</text>
+<g id="plot">
+<path d="M470 24 V142 H730" fill="none" stroke="#3d444d" stroke-width="1"/>
+<text class="axis" x="478" y="22" font-size="14" fill="#9198a1">return</text>
+<text class="axis" x="730" y="160" text-anchor="end" font-size="14" fill="#9198a1">volatility</text>
+<circle data-key="ga" cx="660.7" cy="48.3" r="6" fill="#4493f8"/>
+<text class="ga-label" x="646.7" y="53.3" text-anchor="end" font-size="14" fill="#4493f8">Genetic algorithm</text>
+<circle data-key="rob" cx="691.4" cy="44.9" r="4.5" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+<circle data-key="mkw" cx="693.5" cy="45.0" r="4.5" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+<circle data-key="rp" cx="516.5" cy="93.9" r="4.5" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+<circle data-key="mv" cx="542.5" cy="118.6" r="4.5" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+<circle data-key="cvar" cx="541.9" cy="119.1" r="4.5" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+</g>
+<text x="730" y="184" text-anchor="end" font-size="14" fill="#9198a1">6 strategies on a held-out year · Sharpe 2.20</text>
+</svg>
